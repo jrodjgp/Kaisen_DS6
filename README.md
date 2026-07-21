@@ -73,4 +73,3 @@ UI, client-side state and persistence, authenticated Supabase access, stock
 and sale flows, barcode scanning, automated tests, and Android branding. The
 source is provided for review; the backend runtime values are deliberately
 omitted so the project can be inspected without publishing credentials.
-
