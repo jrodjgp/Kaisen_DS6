@@ -65,11 +65,3 @@ powershell -ExecutionPolicy Bypass -File .\scripts\validate_handoff.ps1
 No service-role key, database password, signing key, or real runtime secret
 belongs in the Flutter client or in this repository. Use client-safe runtime
 values only, and keep private configuration outside Git.
-
-## Portfolio note
-
-The repository demonstrates a complete Android application workflow: Flutter
-UI, client-side state and persistence, authenticated Supabase access, stock
-and sale flows, barcode scanning, automated tests, and Android branding. The
-source is provided for review; the backend runtime values are deliberately
-omitted so the project can be inspected without publishing credentials.
