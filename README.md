@@ -21,6 +21,22 @@ delivery path, and the engineering decisions behind the implementation.
 - Android launcher icon and splash branding.
 - Flutter tests and repeatable handoff validation scripts.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/01-login.png" width="190" alt="Kaisen login screen" />
+  <img src="docs/screenshots/02-dashboard.png" width="190" alt="Kaisen operations dashboard" />
+  <img src="docs/screenshots/03-catalog.png" width="190" alt="Kaisen inventory catalog" />
+</p>
+<p align="center"><sub>Authentication · Operations dashboard · Inventory catalog</sub></p>
+
+<p align="center">
+  <img src="docs/screenshots/04-new-product.png" width="190" alt="Kaisen new product form" />
+  <img src="docs/screenshots/05-sales-history.png" width="190" alt="Kaisen sales history" />
+</p>
+<p align="center"><sub>Product creation · Sales history</sub></p>
+
+
 ## Technology
 
 - Flutter 3.44.6 / Dart 3.12.2
